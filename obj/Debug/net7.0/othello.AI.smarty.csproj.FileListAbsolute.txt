@@ -1,0 +1,5 @@
+/Users/jordynetarver/Downloads/head2head_othello/othello.AI.smarty/obj/Debug/net7.0/othello.AI.smarty.csproj.AssemblyReference.cache
+/Users/jordynetarver/Downloads/head2head_othello/othello.AI.smarty/obj/Debug/net7.0/othello.AI.smarty.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jordynetarver/Downloads/head2head_othello/othello.AI.smarty/obj/Debug/net7.0/othello.AI.smarty.AssemblyInfoInputs.cache
+/Users/jordynetarver/Downloads/head2head_othello/othello.AI.smarty/obj/Debug/net7.0/othello.AI.smarty.AssemblyInfo.cs
+/Users/jordynetarver/Downloads/head2head_othello/othello.AI.smarty/obj/Debug/net7.0/othello.AI.smarty.csproj.CoreCompileInputs.cache

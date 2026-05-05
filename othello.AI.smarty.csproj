@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+<ItemGroup>
+    <Reference Include="Othello.Contract">
+      <HintPath>../head2head_othello/Othello.Contract/bin/Debug/net7.0/Othello.Contract.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
